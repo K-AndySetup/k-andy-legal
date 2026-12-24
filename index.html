@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Datenschutz &amp; Impressum – K-Andy Setup &amp; Coaching × Setup-Factory</title>
+  <title>Datenschutz, Kontolöschung &amp; Impressum – K-Andy Setup &amp; Coaching × Setup-Factory</title>
   <style>
     :root {
       --bg: #121212;
@@ -12,18 +12,20 @@
       --text: #F5F5F5;
       --muted: #B8B8B8;
       --border: #2E2E2E;
+      --warn-bg: #2A1D1D;
     }
     * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
     body {
       margin: 0;
       padding: 24px 16px 64px;
       background: var(--bg);
       color: var(--text);
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      line-height: 1.6;
+      line-height: 1.65;
     }
     .container {
-      max-width: 820px;
+      max-width: 860px;
       margin: 0 auto;
     }
     header {
@@ -59,27 +61,29 @@
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 20px;
-      margin-bottom: 20px;
+      padding: 22px;
+      margin-bottom: 22px;
     }
     h2 {
-      margin: 0 0 12px;
-      font-size: 1.25rem;
+      margin: 0 0 14px;
+      font-size: 1.28rem;
       color: #FFFFFF;
       border-left: 4px solid var(--accent);
       padding-left: 10px;
     }
     h3 {
-      margin: 18px 0 6px;
-      font-size: 1.02rem;
+      margin: 22px 0 8px;
+      font-size: 1.03rem;
       color: #FFFFFF;
     }
     p, li { color: var(--text); }
-    ul { padding-left: 20px; margin: 6px 0 12px; }
+    ul, ol { padding-left: 20px; margin: 6px 0 12px; }
+    li { margin-bottom: 6px; }
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
       gap: 14px;
+      margin: 12px 0;
     }
     .box {
       background: var(--bg);
@@ -88,101 +92,295 @@
       padding: 14px;
       font-size: 0.92rem;
     }
-    a { color: #FF6B6B; }
-    .note {
-      color: var(--muted);
-      font-size: 0.85rem;
-      margin-top: 24px;
+    .highlight {
+      background: var(--warn-bg);
+      border: 1px solid var(--accent);
+      border-radius: 8px;
+      padding: 14px;
+      margin: 12px 0;
+      font-size: 0.94rem;
     }
+    code {
+      background: var(--bg);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.88em;
+      border: 1px solid var(--border);
+    }
+    a { color: #FF6B6B; }
   </style>
 </head>
 <body>
   <div class="container">
     <header>
-      <h1>Datenschutz, Impressum &amp; Haftungsausschluss</h1>
-      <div class="subtitle">App: K-Andy Setup &amp; Coaching × Setup-Factory · Stand: Dezember 2026</div>
+      <h1>Datenschutzerklärung, Kontolöschung &amp; Impressum</h1>
+      <div class="subtitle">Mobile App: K-Andy Setup &amp; Coaching × Setup-Factory · Stand: Dezember 2026</div>
     </header>
 
     <nav>
       <a href="#datenschutz">Datenschutzerklärung</a>
+      <a href="#loeschung">Konto &amp; Daten löschen</a>
       <a href="#impressum">Impressum</a>
       <a href="#haftung">Haftungsausschluss</a>
     </nav>
 
+    <!-- DATENSCHUTZERKLÄRUNG -->
     <section id="datenschutz">
       <h2>Datenschutzerklärung (DSGVO)</h2>
 
-      <h3>1. Verantwortliche Stellen</h3>
-      <p>Für die Verarbeitung personenbezogener Daten im Rahmen der App sind im Zusammenwirken verantwortlich:</p>
+      <p>
+        Mit dieser Datenschutzerklärung informieren wir Sie gemäß Art. 13 und 14 der Datenschutz-Grundverordnung (DSGVO)
+        darüber, welche personenbezogenen Daten bei der Nutzung der mobilen App
+        <strong>„K-Andy Setup &amp; Coaching × Setup-Factory“</strong> (iOS und Android) sowie dieser Informationsseite
+        (<code>https://legal.k-andy.de</code>) verarbeitet werden.
+      </p>
+
+      <h3>1. Verantwortlicher &amp; Kooperationspartner</h3>
+      <p>
+        Verantwortlicher Betreiber der App und dieser Informationsseite im Sinne der DSGVO ist
+        <strong>K-Andy Setup &amp; Coaching</strong> (Andreas Krüger). Soweit Sie im Rahmen der Nutzung oder
+        Registrierung ausdrücklich in die Datenfreigabe einwilligen, erhält unser Kooperationspartner
+        <strong>Setup-Factory</strong> (Andreas Schauber) Zugriff auf Ihre freigegebenen Fahrzeug- und Setup-Daten,
+        um Fahrwerksleistungen und Abstimmungen eigenständig durchzuführen bzw. zu dokumentieren:
+      </p>
       <div class="grid">
         <div class="box">
+          <strong>Verantwortlicher Betreiber:</strong><br />
           <strong>K-Andy Setup &amp; Coaching</strong><br />
-          Andreas Krüger<br />
-          Kubinhof 4, 30655 Hannover<br />
+          Inhaber: Andreas Krüger<br />
+          Kubinhof 4, 30655 Hannover, Deutschland<br />
           Tel.: <a href="tel:+4915204527739">0152-04527739</a><br />
           E-Mail: <a href="mailto:setup@k-andy.de">setup@k-andy.de</a>
         </div>
         <div class="box">
+          <strong>Kooperationspartner (bei Freigabe):</strong><br />
           <strong>Setup-Factory</strong><br />
-          Andreas Schauber<br />
-          Pelzleinstrasse 38, 90574 Roßtal<br />
+          Inhaber: Andreas Schauber<br />
+          Pelzleinstrasse 38, 90574 Roßtal, Deutschland<br />
           Tel.: <a href="tel:+491728174823">0172-8174823</a><br />
           E-Mail: <a href="mailto:info@setup-factory.de">info@setup-factory.de</a><br />
           Web: <a href="https://www.setup-factory.de" rel="noopener">www.setup-factory.de</a>
         </div>
       </div>
+      <p>
+        <strong>Zentrale Anlaufstelle für Datenschutzanfragen:</strong> Andreas Krüger
+        (<a href="mailto:setup@k-andy.de">setup@k-andy.de</a>).
+      </p>
 
-      <h3>2. Verarbeitete Daten &amp; Zwecke</h3>
+      <h3>2. Welche Daten wir in der App verarbeiten &amp; zu welchen Zwecken</h3>
       <ul>
-        <li><strong>Account- &amp; Profildaten:</strong> E-Mail-Adresse, Name, optional Telefon sowie Fahrerdaten (Größe, Gewicht) zur Kontoerstellung, Authentifizierung und Coaching-Zuordnung.</li>
-        <li><strong>Garagen- &amp; Setup-Daten:</strong> Motorräder, Fahrwerkskomponenten, Einheiten, Umbau-Freitext, Messwerte, Strecken-Setups, Reifen-/Luftdruckdaten und Notizen.</li>
-        <li><strong>Einwilligung zur Datenfreigabe:</strong> Soweit Sie im Rahmen der Registrierung einwilligen, können berechtigte Admins (K-Andy Setup &amp; Coaching / Setup-Factory) freigegebene Fahrzeug- und Setup-Daten einsehen und Basis-Setups hinterlegen.</li>
+        <li>
+          <strong>Konto- und Profildaten:</strong> Bei der Registrierung und Nutzung Ihres Nutzerkontos verarbeiten wir Ihre
+          E-Mail-Adresse, Ihr verschlüsselt gespeichertes Passwort, Ihren Namen, optional Ihre Telefonnummer sowie
+          Zeitstempel und Status Ihrer Einwilligung zur Datenfreigabe.
+          <br /><em>Zweck:</em> Kontoerstellung, Anmeldung, Passwort-Wiederherstellung und eindeutige Kunden-Zuordnung.
+          <br /><em>Rechtsgrundlage:</em> Art. 6 Abs. 1 lit. b DSGVO (Nutzungsvertrag über die App).
+        </li>
+        <li>
+          <strong>Fahrerangaben zur Fahrwerksabstimmung:</strong> Körpergröße (cm), Körpergewicht (kg) und optional
+          Gewicht mit Schutzausrüstung (kg).
+          <br /><em>Zweck:</em> Technische Berechnung von Federraten sowie statischem und dynamischem Negativfederweg (N<sub>1</sub>/N<sub>2</sub>).
+          Diese Angaben werden ausschließlich zur Fahrwerksabstimmung verwendet und nicht zu medizinischen oder
+          Profilbildungszwecken ausgewertet.
+          <br /><em>Rechtsgrundlage:</em> Art. 6 Abs. 1 lit. b DSGVO (Bereitstellung der Kernfunktion) bzw. Art. 6 Abs. 1 lit. a DSGVO (freiwillige Eingabe).
+        </li>
+        <li>
+          <strong>Virtuelle Garage &amp; Setup-Daten:</strong> Motorradmarke, Modell, Baujahr, optionaler Spitzname,
+          Angaben zum mechanischen oder elektronischen Fahrwerk, verbaute Federelemente und Federraten, Einheiten,
+          Freitextnotizen zu Fahrwerksumbauten, ein zufällig erzeugter QR-Code-Token je Fahrzeug sowie alle dokumentierten
+          Istwerte, Profi-Basis-Setups und eigenen Strecken-Setups (Messwerte in mm, Dämpfungs- und Vorspannungswerte,
+          Fahrmodi, ausgewählte Rennstrecken/Straßenprofile, Reifen, Luftdrücke, Wetterhinweise und Notizen).
+          <br /><em>Zweck:</em> Digitale Dokumentation, Vergleich und Verwaltung Ihrer Fahrwerkseinstellungen.
+          <br /><em>Rechtsgrundlage:</em> Art. 6 Abs. 1 lit. b DSGVO.
+        </li>
+        <li>
+          <strong>Freigabe an K-Andy Setup &amp; Coaching und Setup-Factory:</strong> Soweit Sie bei der Registrierung
+          ausdrücklich einwilligen, erhalten autorisierte Administratoren von K-Andy Setup &amp; Coaching sowie unseres
+          Kooperationspartners Setup-Factory Zugriff auf Ihr Profil, Ihre hinterlegten Motorräder sowie Ihre Ist-, Basis-
+          und Strecken-Setups, um Fahrwerksmessungen zu dokumentieren, Basis-Setups zu hinterlegen und Sie beim Coaching
+          bzw. Service zu betreuen.
+          <br /><em>Rechtsgrundlage:</em> Art. 6 Abs. 1 lit. a DSGVO (Einwilligung) sowie Art. 6 Abs. 1 lit. b DSGVO
+          im Rahmen einer beauftragten Service- oder Coachingleistung. Eine erteilte Einwilligung können Sie jederzeit
+          mit Wirkung für die Zukunft widerrufen.
+        </li>
+        <li>
+          <strong>Kontaktaufnahme:</strong> Wenn Sie uns per E-Mail oder Telefon kontaktieren, verarbeiten wir Ihre
+          Kontaktdaten und Ihr Anliegen zur Bearbeitung Ihrer Anfrage (Art. 6 Abs. 1 lit. b bzw. lit. f DSGVO).
+        </li>
       </ul>
 
-      <h3>3. Infrastruktur &amp; Auftragsverarbeiter</h3>
+      <h3>3. Geräteberechtigungen &amp; lokale Speicherung (Offline-Modus)</h3>
       <ul>
-        <li><strong>Supabase:</strong> Hosting, Authentifizierung, Datenbank (inkl. Row-Level Security), E-Mail-Versand (Custom SMTP) sowie Edge Functions (u. a. Kontolöschung).</li>
-        <li><strong>KI-Umbauerkennung (Edge Function <code>parse-suspension-mods</code>):</strong> Wenn Sie die automatische Erkennung für Umbau-Freitexte nutzen, wird der eingegebene Text zur Auswertung an den konfigurierten KI-Dienst übermittelt (ohne API-Keys im App-Code).</li>
-        <li><strong>Webhosting (lima-city):</strong> Beim Aufruf dieser Informationsseite werden technisch erforderliche Server-Logfiles (z. B. IP-Adresse, Zeitpunkt, Browser) verarbeitet.</li>
+        <li>
+          <strong>Kamera-Zugriff:</strong> Die App kann (insbesondere im Profi-Modus) um Zugriff auf die Kamera Ihres
+          Endgeräts bitten, um den QR-Code eines hinterlegten Motorrads zu scannen und das passende Fahrzeug direkt zu
+          öffnen. Das Kamerabild wird ausschließlich lokal und temporär zum Auslesen des QR-Codes ausgewertet; es werden
+          keine Fotos oder Videos gespeichert oder an Server übertragen. Rechtsgrundlage ist Ihre Einwilligung über die
+          Systemabfrage Ihres Betriebssystems (Art. 6 Abs. 1 lit. a DSGVO), die Sie jederzeit in den Geräteeinstellungen
+          widerrufen können.
+        </li>
+        <li>
+          <strong>Lokaler Offline-Speicher:</strong> Um Ihre Anmeldesitzung aufrechtzuerhalten und Ihre Garage sowie
+          zuletzt abgerufene Setups auch ohne Mobilfunkempfang (z. B. im Fahrerlager) anzuzeigen, speichert die App
+          diese Daten lokal im geschützten App-Speicher Ihres Endgeräts. Dieser Zugriff ist zur Bereitstellung der von
+          Ihnen ausdrücklich gewünschten App-Funktion unbedingt erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG, Art. 6 Abs. 1 lit. b DSGVO).
+        </li>
+        <li>
+          <strong>Kein Tracking, keine Werbung, kein Standort-Tracking:</strong> Die App verwendet keine Werbe-IDs, keine
+          Drittanbieter-Werbenetzwerke, keine Tracking- oder Analyse-SDKs und erfasst keine GPS-Standortdaten. Wir
+          verkaufen keine Nutzerdaten an Dritte.
+        </li>
       </ul>
 
-      <h3>4. Rechtsgrundlagen &amp; Speicherdauer</h3>
-      <p>Die Verarbeitung erfolgt auf Grundlage von Art. 6 Abs. 1 lit. a DSGVO (Einwilligung), lit. b DSGVO (Vertragserfüllung / App-Nutzung) sowie lit. f DSGVO (berechtigtes Interesse an Sicherheit und Stabilität). Daten bleiben gespeichert, bis Sie sie löschen oder Ihr Konto entfernen.</p>
-
-      <h3>5. Kontolöschung &amp; Ihre Rechte</h3>
+      <h3>4. Eingesetzte Dienstleister &amp; Drittlandübermittlung</h3>
+      <p>
+        Zur technischen Bereitstellung der App setzen wir ausgewählte Dienstleister als Auftragsverarbeiter gemäß Art. 28
+        DSGVO ein. Soweit Daten in Staaten außerhalb der EU/des EWR (insbesondere die USA) übermittelt werden, erfolgt
+        dies nur auf Basis eines Angemessenheitsbeschlusses (z. B. EU-US Data Privacy Framework) oder geeigneter
+        Garantien nach Art. 46 DSGVO (EU-Standardvertragsklauseln):
+      </p>
       <ul>
-        <li><strong>Direkte Löschung in der App:</strong> Im Tab <em>Info &amp; Einstellungen</em> können Sie Ihr Konto dauerhaft löschen lassen (inkl. Kaskade Ihrer verknüpften Daten).</li>
-        <li><strong>Betroffenenrechte:</strong> Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit sowie Widerruf erteilter Einwilligungen.</li>
-        <li><strong>Beschwerderecht:</strong> Ihnen steht ein Beschwerderecht bei einer Datenschutz-Aufsichtsbehörde zu.</li>
+        <li>
+          <strong>Backend, Authentifizierung &amp; Datenbank – Supabase:</strong>
+          Anbieter: Supabase, Inc., 970 Toa Payoh North #07-04, Singapur / USA (Datenbank-Hosting in der Region
+          <strong>[West EU (Ireland)/ eu-west-1]</strong>).
+          Supabase stellt die Authentifizierung, die PostgreSQL-Datenbank (geschützt durch Row-Level Security) sowie
+          serverseitige Edge Functions (u. a. für die sichere Kontolöschung) bereit.
+        </li>
+        <li>
+          <strong>E-Mail-Versand (System-E-Mails) &amp; DNS-Verwaltung – lima-city:</strong>
+          Anbieter: TrafficPlex GmbH (lima-city), Konsul-Smidt-Str. 90, 28217 Bremen, Deutschland.
+          Über den Mailserver von lima-city werden technisch notwendige Transaktions-E-Mails der App (z. B.
+          Registrierungsbestätigung, Passwort-Reset) versendet sowie die Domain <code>k-andy.de</code> verwaltet.
+        </li>
+        <li>
+          <strong>Hosting dieser Informationsseite (<code>https://legal.k-andy.de</code>) – GitHub Pages:</strong>
+          Anbieter: GitHub, Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, USA (EU-Vertreter: GitHub B.V.,
+          Prins Bernhardplein 200, 1097 JB Amsterdam, Niederlande). Beim Aufruf dieser Webseite werden technisch
+          erforderliche Server-Logfiles (IP-Adresse, Datum/Uhrzeit, aufgerufene Seite, Browsertyp) zur Auslieferung und
+          Sicherheit verarbeitet (Art. 6 Abs. 1 lit. f DSGVO). GitHub, Inc. ist nach dem EU-US Data Privacy Framework
+          zertifiziert.
+        </li>
+        <li>
+          <strong>Download über App Stores (Apple &amp; Google):</strong>
+          Beim Herunterladen der App über den Apple App Store (Apple Distribution International Ltd., Irland / Apple Inc., USA)
+          oder den Google Play Store (Google Ireland Limited, Irland / Google LLC, USA) werden die dafür erforderlichen
+          Daten (z. B. Apple-ID/Google-Konto, Zeitpunkt, Gerätekennung) durch den jeweiligen Store-Betreiber in eigener
+          Verantwortlichkeit verarbeitet.
+        </li>
+      </ul>
+
+      <h3>5. Speicherdauer</h3>
+      <p>
+        Wir speichern Ihre Konto-, Fahrzeug- und Setup-Daten so lange, wie Ihr Nutzerkonto besteht oder Sie einzelne
+        Einträge bzw. Motorräder selbst löschen. Nach Löschung Ihres Kontos werden alle zugehörigen Daten in der
+        App-Datenbank unverzüglich und dauerhaft entfernt (inkl. Kaskadenlöschung Ihrer Motorräder und Setups).
+        Sollten im Rahmen separater Werkstatt- oder Coaching-Aufträge gesetzliche Aufbewahrungspflichten bestehen
+        (z. B. Rechnungsbelege nach HGB/AO für 6 bis 10 Jahre), bleiben diese außerhalb der App-Datenbank unberührt.
+      </p>
+
+      <h3>6. Minderjährige</h3>
+      <p>
+        Die App richtet sich an Motorradfahrerinnen und Motorradfahrer. Eine eigenständige Registrierung und Erteilung
+        datenschutzrechtlicher Einwilligungen ist gemäß Art. 8 DSGVO ab dem vollendeten 16. Lebensjahr möglich; jüngere
+        Nutzer benötigen die Zustimmung der Erziehungsberechtigten.
+      </p>
+
+      <h3>7. Ihre Rechte als betroffene Person</h3>
+      <p>Sie haben gegenüber uns jederzeit folgende Rechte hinsichtlich Ihrer personenbezogenen Daten:</p>
+      <ul>
+        <li><strong>Auskunft</strong> über die verarbeiteten Daten (Art. 15 DSGVO),</li>
+        <li><strong>Berichtigung</strong> unrichtiger oder Vervollständigung unvollständiger Daten (Art. 16 DSGVO),</li>
+        <li><strong>Löschung</strong> Ihrer Daten (Art. 17 DSGVO),</li>
+        <li><strong>Einschränkung der Verarbeitung</strong> (Art. 18 DSGVO),</li>
+        <li><strong>Datenübertragbarkeit</strong> in einem strukturierten, gängigen Format (Art. 20 DSGVO),</li>
+        <li><strong>Widerspruch</strong> gegen Verarbeitungen auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO (Art. 21 DSGVO),</li>
+        <li><strong>Widerruf</strong> erteilter Einwilligungen mit Wirkung für die Zukunft (Art. 7 Abs. 3 DSGVO),</li>
+        <li>
+          <strong>Beschwerderecht</strong> bei einer Datenschutz-Aufsichtsbehörde (Art. 77 DSGVO), insbesondere bei der
+          Landesbeauftragten für den Datenschutz Niedersachsen (LFD Niedersachsen) oder – soweit Daten bei
+          Setup-Factory verarbeitet werden – beim Bayerischen Landesamt für Datenschutzaufsicht (BayLDA).
+        </li>
       </ul>
     </section>
 
-    <section id="impressum">
-      <h2>Impressum</h2>
-      <div class="grid">
-        <div class="box">
-          <strong>K-Andy Setup &amp; Coaching</strong><br />
-          Andreas Krüger<br />
-          Kubinhof 4, 30655 Hannover<br />
-          Mobil: <a href="tel:+4915204527739">0152-04527739</a><br />
-          E-Mail: <a href="mailto:setup@k-andy.de">setup@k-andy.de</a>
-        </div>
-        <div class="box">
-          <strong>Setup-Factory</strong><br />
-          Andreas Schauber<br />
-          Pelzleinstrasse 38, 90574 Roßtal<br />
-          Mobil: <a href="tel:+491728174823">0172-8174823</a><br />
-          E-Mail: <a href="mailto:info@setup-factory.de">info@setup-factory.de</a><br />
-          Web: <a href="https://www.setup-factory.de" rel="noopener">www.setup-factory.de</a>
-        </div>
+    <!-- KONTOLÖSCHUNG (FÜR GOOGLE PLAY & APPLE APP STORE) -->
+    <section id="loeschung">
+      <h2>Konto &amp; alle Daten löschen</h2>
+      <p>
+        Sie können Ihr Benutzerkonto und sämtliche damit verknüpften Daten jederzeit vollständig löschen lassen:
+      </p>
+      <div class="highlight">
+        <strong>Option 1 – Direkt in der App (sofortige Löschung):</strong>
+        <ol>
+          <li>Öffnen Sie die App und melden Sie sich an.</li>
+          <li>Wechseln Sie zum Tab <strong>„Info &amp; Einstellungen“</strong>.</li>
+          <li>Tippen Sie auf <strong>„Account &amp; alle Daten dauerhaft löschen“</strong> und bestätigen Sie den Sicherheitsdialog.</li>
+        </ol>
+        Ihr Authentifizierungs-Account, Ihr Profil, alle gespeicherten Motorräder sowie alle zugehörigen Setup-Einträge
+        werden daraufhin sofort und unwiderruflich aus unserer Datenbank gelöscht.
       </div>
-      <p class="note">Hinweis: Bitte ergänzen Sie ggf. Steuernummer / USt-IdNr. (sofern vorhanden), falls für den jeweiligen Betrieb gesetzlich erforderlich.</p>
+      <div class="box">
+        <strong>Option 2 – Per E-Mail (falls Sie die App bereits deinstalliert haben):</strong><br />
+        Senden Sie uns eine kurze Nachricht von Ihrer registrierten E-Mail-Adresse mit dem Betreff
+        <em>„Kontolöschung App“</em> an <a href="mailto:setup@k-andy.de?subject=Kontol%C3%B6schung%20App">setup@k-andy.de</a>.
+        Wir löschen Ihr Konto und alle zugehörigen App-Daten nach kurzer Zuordnung unverzüglich (in der Regel innerhalb
+        von 7 Werktagen) und bestätigen Ihnen die Durchführung per E-Mail.
+      </div>
     </section>
 
+    <!-- IMPRESSUM -->
+    <section id="impressum">
+      <h2>Impressum (Angaben gemäß § 5 DDG)</h2>
+      <p><strong>Betreiber der App und Diensteanbieter:</strong></p>
+      <div class="box">
+        <strong>K-Andy Setup &amp; Coaching</strong><br />
+        Inhaber: Andreas Krüger<br />
+        Kubinhof 4<br />
+        30655 Hannover, Deutschland<br /><br />
+        Telefon: <a href="tel:+4915204527739">0152-04527739</a><br />
+        E-Mail: <a href="mailto:setup@k-andy.de">setup@k-andy.de</a>
+      </div>
+
+      <h3>Kooperationspartner (Fahrwerksservice &amp; Mitnutzung der Plattform)</h3>
+      <p>
+        Die App wird im Rahmen einer Kooperation mit <strong>Setup-Factory</strong> (Andreas Schauber,
+        <a href="https://www.setup-factory.de" rel="noopener">www.setup-factory.de</a>) genutzt. Verantwortlich für
+        den technischen Betrieb der App und diese Informationsseite ist ausschließlich K-Andy Setup &amp; Coaching.
+      </p>
+
+      <h3>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h3>
+      <p>Andreas Krüger, Kubinhof 4, 30655 Hannover</p>
+
+      <h3>Verbraucherstreitbeilegung (§ 36 VSBG)</h3>
+      <p>
+        Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer
+        Verbraucherschlichtungsstelle teilzunehmen.
+      </p>
+    </section>
+
+    <!-- HAFTUNGSAUSSCHLUSS -->
     <section id="haftung">
-      <h2>Haftungsausschluss</h2>
-      <p>Alle Angaben zu Fahrwerkseinstellungen, Negativfederwegen, Dämpfungswerten, Luftdrücken und Strecken-Setups dienen ausschließlich als Dokumentation und Orientierungshilfe. Anpassungen am Fahrwerk und die Teilnahme am Straßen- oder Rennstreckenbetrieb erfolgen auf eigene Verantwortung und Gefahr.</p>
-      <p>Für die Richtigkeit, Vollständigkeit und Aktualität nutzergenerierter Einträge sowie externer Verlinkungen wird keine Gewähr übernommen.</p>
+      <h2>Haftungsausschluss &amp; Sicherheitshinweis</h2>
+      <p>
+        Alle in der App dargestellten Angaben zu Fahrwerkseinstellungen, Negativfederwegen, Dämpfungswerten (Klicks,
+        Umdrehungen, elektronische Stufen), Vorspannungen, Fahrzeughöhen, Reifenluftdrücken sowie Strecken-Setups dienen
+        ausschließlich der Dokumentation und unverbindlichen Orientierung.
+      </p>
+      <p>
+        <strong>Eigenverantwortung &amp; Sicherheit:</strong> Veränderungen am Motorradfahrwerk und an der Bereifung
+        beeinflussen das Fahr-, Brems- und Stabilitätsverhalten unmittelbar. Sämtliche Einstellungen, Umbauten sowie
+        die Teilnahme am öffentlichen Straßenverkehr und am Rennstreckenbetrieb erfolgen ausschließlich auf eigene
+        Verantwortung und Gefahr. Prüfen Sie nach jeder Änderung sorgfältig Freigängigkeit, Verschraubungen und
+        Fahrverhalten. Bei Umbauten im öffentlichen Straßenverkehr sind die geltenden Zulassungsvorschriften
+        (z. B. StVZO, ABE, Teilegutachten) eigenverantwortlich zu beachten.
+      </p>
+      <p>
+        <strong>Nutzereinträge &amp; gesetzliche Haftung:</strong> Für die Richtigkeit, Vollständigkeit und Aktualität
+        von Nutzereingaben sowie extern verlinkten Inhalten wird keine Gewähr übernommen. Zwingende gesetzliche
+        Haftungsansprüche (insbesondere bei Vorsatz, grober Fahrlässigkeit sowie Verletzung von Leben, Körper oder
+        Gesundheit) bleiben unberührt.
+      </p>
     </section>
   </div>
 </body>
